@@ -1,51 +1,194 @@
-# Elections
+# Election Website 🗳️
 
-Welcome to your Elections project. This is the template. Follow along and make a website.
+A full-stack web application that simulates an election system. This repository represents the **real development version** of the project, where all progress is committed step by step so others can follow along.
 
-**Please note that you are not allowed to add the XML-files containing the information about the elections to your git-repo. Per election the size of the dataset is about 2GB!**
+---
 
+## 📌 Table of Contents
 
-# Editing this README
+* [Project Description](#project-description)
+* [Features](#features)
+* [Tech Stack](#tech-stack)
+* [Project Structure](#project-structure)
+* [Installation](#installation)
+* [Usage](#usage)
+* [Important Notes](#important-notes)
+* [Roadmap](#roadmap)
+* [Contributing](#contributing)
+* [Support](#support)
+* [Author](#author)
+* [License](#license)
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+---
 
-## Suggestions for a good README
+## 📖 Project Description
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+This project is built as part of a learning and development journey to create a realistic election system using modern web technologies. The application allows users to view elections, see candidates, cast votes, and view results.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+The goal is to build everything from scratch while keeping the codebase clean, documented, and easy to follow.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+---
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+## ✨ Features
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+* View candidates
+* View parties
+* View election results
+* VoteGuide to help with choosing a political party
+* User-friendly interface
+* Modular frontend and backend
+* RESTful backend API
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+(Features will expand over time.)
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+---
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## 🧰 Tech Stack
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+### Frontend
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+* Vue.js (Vite)
+* HTML
+* CSS
+* JavaScript
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+### Backend
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+* Java
+* Spring Boot
 
-## License
-For open source projects, say how it is licensed.
+### Database
+* In memory (h2)
+* Real online database to be added
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+## 📁 Project Structure
+
+```
+elections-website/
+├── election-frontend/   # Vue frontend
+├── election-backend/    # Spring Boot backend
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+### Requirements
+
+Make sure you have the following installed:
+
+* Node.js
+* npm
+* Java JDK 17+
+* IntelliJ IDEA (recommended)
+
+---
+
+Clone the repository
+
+If you want a clean starter version of this project, clone the template repository:
+```bash
+git clone https://github.com/shakhianwari/election-website-template.git
+cd election-website-template
+```
+
+### Frontend Setup
+
+```bash
+cd election-frontend
+npm install
+npm run dev
+```
+
+---
+
+### Backend Setup
+
+1. Open `election-backend` in IntelliJ
+2. Let Maven/Gradle sync
+3. Run the Spring Boot application
+
+---
+
+## ▶️ Usage
+
+Once both frontend and backend are running:
+
+* Open the frontend in your browser
+* View available elections
+* Select candidates
+* Cast votes
+* View results
+
+---
+
+## ⚠️ Important Notes
+
+### Large XML Datasets
+
+You are **NOT allowed** to push the XML files containing real election data to this repository.
+
+Reason:
+
+* Each election dataset is ~2GB
+* GitHub does not support such large files
+
+Recommended alternatives:
+
+* Use a small sample dataset
+* Store real datasets locally
+* Use cloud storage
+
+---
+
+## 🗺️ Roadmap
+
+Planned improvements:
+
+* Database integration
+* Authentication system
+* Admin panel
+* Result analytics
+* Deployment
+* Unit testing
+
+---
+
+## 🤝 Contributing
+
+This is a personal learning project, but others are welcome to explore and experiment with it.
+
+You are free to:
+
+* Fork this repository
+
+* Pull it to your own computer
+
+* Push it to your own GitHub repo
+
+Modify it for learning purposes
+---
+
+## 🆘 Support
+
+If you have questions or suggestions, open an issue on GitHub.
+
+---
+
+## 👤 Author
+
+**Sakhi Anwari**
+Software Engineering Student
+
+---
+
+## 📄 License
+
+This project is for educational purposes only.
+
+---
+
+If you find this project useful, consider starring the repository!
